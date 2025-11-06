@@ -1,0 +1,14 @@
+{
+    "precision": 0.9083673509208617,
+    "recall": 0.9071951161520418,
+    "f1_score": 0.9067067032547226,
+    "total_muestras": 19800,
+    "distribucion_clases": {
+        "alegr\u00eda": 3236,
+        "enojo": 3363,
+        "tristeza": 3365,
+        "sorpresa": 3361,
+        "amor": 3232,
+        "miedo": 3243
+    }
+}
